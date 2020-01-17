@@ -18,7 +18,6 @@ Current tree (some parts of it)
     │   ├── application.py
     │   ├── environment.py
     │   └── views.py
-    ├── __init__.py
     ├── logging
     ├── models
     ├── shared
