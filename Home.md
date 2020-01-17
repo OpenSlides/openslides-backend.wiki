@@ -3,8 +3,8 @@
 Current tree (some parts of it)
 
     openslides_backend
-    ├── action_handler
-    │   ├── actions
+    ├── action_handler  -> should be renamed to "actions"
+    │   ├── actions  -> bad double name
     │   │   ├── action_map.py
     │   │   ├── base.py
     │   │   ├── mediafile
