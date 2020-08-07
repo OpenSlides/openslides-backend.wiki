@@ -1,0 +1,77 @@
+Im Folgenden sind alle actions aufgelistet, die noch implementiert werden müssen. Bitte haltet diese Liste aktuell.
+
+Noch offen:
+- `agenda_item.assign`
+- `agenda_item.sort`
+- `assignment.sort`
+- `assignment.change_candidate`
+- `assignment.add_self`
+- `assignment.delete_self`
+- `committee.update`
+- `committee.delete`
+- `history`
+- `list_of_speakers.create`
+- `list_of_speakers.update`
+- `list_of_speakers.delete`
+- `list_of_speakers.manage_speakers`
+- `list_of_speakers.mark_speaker`
+- `list_of_speakers.speak`
+- `list_of_speakers.stop_current_speaker`
+- `list_of_speakers.delete_all_speakers_of_all_lists`
+- `list_of_speakers.sort`
+- `list_of_speakers.re_add_last`
+- `list_of_speakers.prune`
+- `login_data.refresh`
+- `mediafile.upload`
+- `mediafile.move`
+- `mediafile.bulk_delete`
+- `media_manage.set_as`
+- `motion.create`
+- `motion.update` (Bisher nur id, title, statute_paragraph_id implementiert)
+- `motion.sort_in_category`
+- `motion.support`
+- `motion.follow_recommendation`
+- `motion.manage_comments`
+- `motion.numbering_in_category`
+- `motion.create_poll`
+- `motion_change_recommendation.create`
+- `motion_change_recommendation.update`
+- `motion_change_recommendation.delete`
+- `motion_block.create`
+- `motion_block.update`
+- `motion_block.delete`
+- `motion_block.follow_recommendations`
+- `motion_multiselect.move_item_to`
+- `motion_multiselect.set_recommendation`
+- `motion_multiselect.change_submitters`
+- `motion_multiselect.change_tags`
+- `motion_state.create`
+- `motion_state.update`
+- `motion_state.delete`
+- `motion_statute_paragraph.create`
+- `motion_statute_paragraph.update`
+- `motion_statute_paragraph.delete`
+- `motion_workflow.create`
+- `motion_workflow.update`
+- `motion_workflow.delete`
+- `pdf.convert_url_to_base_64`
+- `tag.create`
+- `tag.update`
+- `tag.delete`
+- `user.reset_password`
+- `user.set_new_password`
+- `user.bulk_reset_password`
+- `user.bulk_generate_new_password`
+- `user.bulk_create`
+- `user.bulk_delete`
+- `user.bulk_set_state`
+- `user.bulk_alter_group`
+- `user.bulk_send_invitation_email`
+
+In Arbeit:
+- Ludwig
+  - `motion_category.create`
+  - `motion_category.update`
+  - `motion_category.delete`
+  - `motion_category.sort_categories`
+  - `motion_category.sort_motions_in_categories`
