@@ -60,7 +60,7 @@ In Arbeit:
   - `motion_category.update`
   - `motion_category.delete`
   - `motion_category.sort_categories`
-  - `motion_category.sort_motions_in_categories`
+  - `motion_category.sort_motions_in_categories`  -> Ich vermute, es gibt nur eine Action `motion_category.sort`, die beides macht.
 
 (Noch) nicht relevant:
 - `history`
