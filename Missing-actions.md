@@ -9,7 +9,6 @@ Noch offen:
 - `assignment.delete_self`
 - `committee.update`
 - `committee.delete`
-- `history`
 - `list_of_speakers.create`
 - `list_of_speakers.update`
 - `list_of_speakers.delete`
@@ -21,11 +20,10 @@ Noch offen:
 - `list_of_speakers.sort`
 - `list_of_speakers.re_add_last`
 - `list_of_speakers.prune`
-- `login_data.refresh`
-- `mediafile.upload`
+- `mediafile.create`
 - `mediafile.move`
-- `mediafile.bulk_delete`
-- `media_manage.set_as`
+- `mediafile.set_as_logo`
+- `mediafile.set_as_font`
 - `motion.create`
 - `motion.update` (Bisher nur id, title, statute_paragraph_id implementiert)
 - `motion.sort_in_category`
@@ -41,10 +39,6 @@ Noch offen:
 - `motion_block.update`
 - `motion_block.delete`
 - `motion_block.follow_recommendations`
-- `motion_multiselect.move_item_to`
-- `motion_multiselect.set_recommendation`
-- `motion_multiselect.change_submitters`
-- `motion_multiselect.change_tags`
 - `motion_state.create`
 - `motion_state.update`
 - `motion_state.delete`
@@ -54,19 +48,11 @@ Noch offen:
 - `motion_workflow.create`
 - `motion_workflow.update`
 - `motion_workflow.delete`
-- `pdf.convert_url_to_base_64`
 - `tag.create`
 - `tag.update`
 - `tag.delete`
 - `user.reset_password`
 - `user.set_new_password`
-- `user.bulk_reset_password`
-- `user.bulk_generate_new_password`
-- `user.bulk_create`
-- `user.bulk_delete`
-- `user.bulk_set_state`
-- `user.bulk_alter_group`
-- `user.bulk_send_invitation_email`
 
 In Arbeit:
 - Ludwig
@@ -75,3 +61,20 @@ In Arbeit:
   - `motion_category.delete`
   - `motion_category.sort_categories`
   - `motion_category.sort_motions_in_categories`
+
+(Noch) nicht relevant:
+- `history`
+- `motion_multiselect.move_item_to`
+- `motion_multiselect.set_recommendation`
+- `motion_multiselect.change_submitters`
+- `motion_multiselect.change_tags`
+- `user.bulk_reset_password`
+- `user.bulk_generate_new_password`
+- `user.bulk_create`
+- `user.bulk_delete`
+- `user.bulk_set_state`
+- `user.bulk_alter_group`
+- `user.bulk_send_invitation_email`
+- `mediafile.bulk_delete`
+- `login_data.refresh`
+- `pdf.convert_url_to_base_64`
