@@ -1,0 +1,1 @@
+The backend follows the schema of `null == undefined`. When creating a model, `null`-fields will be ignored (the same way as if they hadn't been sent). The only exception from this rule is when one updates a model: Then, `null`/`None` can be given to explicitly delete the field. This is forbidden for required fields.
