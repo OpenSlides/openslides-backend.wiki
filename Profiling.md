@@ -35,3 +35,7 @@ To get a visual representation, `gprof2dot` (https://github.com/jrfonseca/gprof2
 gprof2dot -f pstats <filename> | dot -Tpng -o output.png
 ```
 This graph can then be used for further analyses.
+
+## Results
+
+The results may differ slightly based on which method you used above, but the general gist should be the same. Currently (June 2021), about 80% of total time are used for HTTP requests issued by `truncate_db` (~34%), `login` (~24%) or `write` (~21%). Therefor, trying to optimize other code places (the other 20%) is not really worth it for now.
