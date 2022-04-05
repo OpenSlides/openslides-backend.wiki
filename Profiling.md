@@ -2,6 +2,13 @@
 
 Run `pytest --profile` (you can also use any other pytest option you like). This creates a `prof` directory with `pstats` files for each test along with a `combined.prof` file, which contains all results combined into one file.
 
+If you do not want the whole overhead of pytest and the setup included in the data, you can also call the profiler programmatically, e.g. with:
+```
+import cProfile
+cProfile.runctx("some_method()", globals(), locals(), filename="profile.out")
+```
+This will execute `some_method` in the current context and put the results into `profile.out`.
+
 ## Analyzing the output
 
 (Hint: you can copy the file to your host system with `docker cp <containerId>:/file/path/within/container /host/path/target`)
